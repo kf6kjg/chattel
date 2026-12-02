@@ -1,4 +1,4 @@
-> **This repository has moved.** Chattel is now developed in the Halcyon repository (`HalcyonGrid/halcyon`, `InWorldz/Chattel`), with this history, and is still published to NuGet from there. See [MOVED.md](MOVED.md).
+> **This repository has moved.** Chattel is now developed in the Halcyon repository (`HalcyonGrid/halcyon`, `src/Chattel`), with this history, and is still published to NuGet from there. See [MOVED.md](MOVED.md).
 
 <table width="100%" border="0">
 	<tr>

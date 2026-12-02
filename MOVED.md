@@ -6,12 +6,12 @@ ADR 0026. It is still a separate NuGet package with its own version (3.0.0) and 
 (MIT), published from there by a tag (`chattel/v3.0.0`; see `docs/chattel/releasing.md`
 in Halcyon). Do not develop it here any more; this repository should be archived.
 
-Where it is now (Halcyon, branch `modernize/dotnet11` until that is merged):
+Where it is now (Halcyon, branch `master`, tagged `v10.0.0`):
 
 | Here | In Halcyon |
 | --- | --- |
-| `Source/Chattel/`, `Source/Chattel-AssetTools/` | `InWorldz/Chattel/`, `InWorldz/Chattel-AssetTools/` |
-| `README.md`, `CHANGELOG.md`, `LICENSE`, `AGENTS.md` | `InWorldz/Chattel/` |
+| `Source/Chattel/`, `Source/Chattel-AssetTools/` | `src/Chattel/`, `src/Chattel-AssetTools/` |
+| `README.md`, `CHANGELOG.md`, `LICENSE`, `AGENTS.md` | `src/Chattel/` |
 | `Source/ChattelTests/`, `Source/Chattel-AssetToolsTests/` | `tests/ChattelTests/`, `tests/Chattel-AssetToolsTests/` |
 | `tests/Chattel.IntegrationTests/` | `tests/Chattel.IntegrationTests/` |
 | `Source/SpeedTests/`, `samples/QuickStart/` | `tools/Chattel.SpeedTests/`, `samples/Chattel.QuickStart/` |
@@ -19,10 +19,10 @@ Where it is now (Halcyon, branch `modernize/dotnet11` until that is merged):
 
 **History.** Branch `modernize/dotnet-latest` (the 3.0 modernization on top of `master`,
 160 commits, never pushed) was imported with `git filter-repo` (paths rewritten, so
-`git log --follow` works) in Halcyon's merge commit `765e7086` ("Import Chattel with its
+`git log --follow` works) in Halcyon's merge commit `0c1aca7b` ("Import Chattel with its
 history"). Halcyon now builds Chattel from source, and Chattel builds the WHIP client
-from source (`InWorldz/Halcyon.Whip.Client`) instead of the InWorldz.Whip.Client 1.1.0.6
-package. All 502 unit tests and the integration tests, including the round trip against
+from source (`src/Halcyon.Whip.Client`) instead of the InWorldz.Whip.Client 1.1.0.6
+package. All its unit tests and the integration tests, including the round trip against
 a real WHIP server, pass there.
 
 **Not imported:**
